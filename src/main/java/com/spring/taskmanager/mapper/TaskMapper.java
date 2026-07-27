@@ -7,7 +7,7 @@ import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")
 public interface TaskMapper {
-    Task toEntity(TaskRequest taskRequest);
+    Task toTaskEntity(TaskRequest taskRequest);
 
-    TaskResponse toResponse(Task task);
+    TaskResponse toTaskResponse(Task task);
 }

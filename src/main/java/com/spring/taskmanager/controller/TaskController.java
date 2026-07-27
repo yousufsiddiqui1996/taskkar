@@ -18,8 +18,7 @@ public class TaskController {
     }
 
     @PostMapping("/task")
-    public ResponseEntity<TaskResponse> createTask(TaskRequest taskRequest){
-        return null;
-
+    public TaskResponse createTask(TaskRequest taskRequest){
+        return taskService.createTask(taskRequest);
     }
 }
